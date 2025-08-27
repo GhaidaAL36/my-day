@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+    <title>stars</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <h1>السماء في يوم ميلادك</h1>
+        <p>دخل تاريخ ميلادك واكتشف كيف كان شكل السماء والنجوم في ذلك اليوم </p>
+
+        <div class="form">
+          <input
+            type="text"
+            id="datePicker"
+            placeholder="DD/MM/YYYY"
+            class="input"
+          />
+          <div class="enter-btn" id="enter">
+            تم <img src="assests/icon.svg" alt="icon" />
+          </div>
+        </div>
+      </div>
+      <div class="result-box">
+        <div class="loader" style="display: none">Loading...</div>
+        <div class="error-msg"></div>
+        <img src=" " alt="result img" class="result-img" />
+        <div class="enter-btn" id="reset">جرب مجدداً</div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  </body>
+</html>
